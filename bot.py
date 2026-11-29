@@ -72,7 +72,12 @@ def save_state(state: dict) -> None:
 
 def read_channels() -> list[str]:
     lines = CHANNELS_FILE.read_text(encoding="utf-8").splitlines()
-    return [l.strip() for l in lines if l.strip() and not l.strip().startswith("#")]
+    out = []
+    for l in lines:
+        l = l.split("#", 1)[0].strip()  # Kommentare entfernen
+        if l:
+            out.append(l)
+    return out
 
 
 def resolve_channel_id(entry: str, cache: dict) -> str | None:
