@@ -1,0 +1,7 @@
+# Ein Kanal pro Zeile. Erlaubt sind:
+#   @handle                                  z. B. @BeispielKanal
+#   https://www.youtube.com/@BeispielKanal
+#   https://www.youtube.com/channel/UCxxxxxxxxxxxxxxxxxxxxxx
+#   UCxxxxxxxxxxxxxxxxxxxxxx
+# Zeilen mit # werden ignoriert.
+
